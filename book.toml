@@ -23,5 +23,5 @@ boost-paragraph = 1
 expand = true
 heading-split-level = 3
 
-[preprocessor.embedify]
-scroll-to-top.enable = true
+[output.html.redirect]
+"desktop/react-native.html" = "../mobile/react-native.html"

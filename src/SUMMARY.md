@@ -55,6 +55,7 @@
   - [flutter](./mobile/flutter.md)
   - [react-native](./mobile/react-native.md)
   - [android](./mobile/android.md)
+  - [Swift](./mobile/swift.md)
 
 - [embedded](./embedded/intro.md)
   - [stm32](./embedded/stm32.md)
